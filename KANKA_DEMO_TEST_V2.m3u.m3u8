@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1 group-title="Live Tests",KANKA Demo - Canlı HLS TS
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+#EXTINF:-1 group-title="Live Tests",KANKA Demo - Canlı HLS fMP4
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8?hls_fmp4
+#EXTINF:-1 group-title="Technical Tests",Apple Bip Bop - Ses ve Görüntü Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 group-title="Technical Tests",Apple fMP4 - Çoklu Format Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 group-title="Movies",Big Buck Bunny - Blender Foundation (2008)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="Movies",Sintel - Blender Foundation (2010)
+https://cdn.theoplayer.com/video/sintel/nosubs.m3u8
+#EXTINF:-1 group-title="Movies",Tears of Steel - Blender Foundation (2012)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 group-title="Movies",Elephants Dream - Blender Foundation (2006)
+https://cdn.theoplayer.com/video/elephants-dream/playlist.m3u8
+#EXTINF:-1 group-title="Movies",Caminandes 2 - Gran Dillama - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm/Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm.480p.vp9.webm
+#EXTINF:-1 group-title="Movies",Caminandes 3 - Llamigos - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.480p.vp9.webm
+#EXTINF:-1 group-title="Movies",Glass Half - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Glass_Half_-_3D_animation_with_OpenGL_cartoon_rendering.webm/Glass_Half_-_3D_animation_with_OpenGL_cartoon_rendering.webm.480p.vp9.webm
+#EXTINF:-1 group-title="Movies",Spring - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.480p.vp9.webm
+#EXTINF:-1 group-title="Movies",Cosmos Laundromat - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.480p.vp9.webm
+#EXTINF:-1 group-title="Documentary Samples",Dünya - Gece ve Gündüz - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005570/Earth_wAtmos_spin_02_1080p60.mp4
+#EXTINF:-1 group-title="Documentary Samples",Ay - 2026 Evreleri - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005588/phases_2026_plain_s_720p30.mp4
+#EXTINF:-1 group-title="Documentary Samples",Güneş Sistemi - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005674/solar_system_EIC_3840x1080.mp4
+#EXTINF:-1 group-title="Documentary Samples",Mars - Viking Görüntüleri - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000700/a000775/a000775.mp4
+#EXTINF:-1 group-title="Documentary Samples",Jüpiter - Yörünge - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004500/a004567/jupiter_opposition_1080p30.mp4
+#EXTINF:-1 group-title="Documentary Samples",Lucy - Asteroit Görevi - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004719/Lucy_oblique_to_top_wPlanets_04_1080p30.mp4
+#EXTINF:-1 group-title="Documentary Samples",Io - Jüpiter’in Uydusu - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030706/io_in_motion_grid_1280x720.mp4
+#EXTINF:-1 group-title="Documentary Samples",Mars - Tharsis Dağları - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000600/a000661/a000661.mp4
