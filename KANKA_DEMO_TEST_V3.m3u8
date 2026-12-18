@@ -1,0 +1,67 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="kanka-demo-v3-01" tvg-name="KANKA Demo - Canlı HLS TS" group-title="Live Tests" tvg-chno="1" channel-number="1",KANKA Demo - Canlı HLS TS
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-02" tvg-name="KANKA Demo - Canlı HLS fMP4" group-title="Live Tests" tvg-chno="2" channel-number="2",KANKA Demo - Canlı HLS fMP4
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8?hls_fmp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-03" tvg-name="Canlı HLS - Test Kartı" group-title="Live Tests" tvg-chno="3" channel-number="3",Canlı HLS - Test Kartı
+https://vs-dash-ww-rd-live.akamaized.net/pl/testcard2020/avc-mobile.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-04" tvg-name="Apple Bip Bop - Ses ve Görüntü Testi" group-title="Technical Tests" tvg-chno="4" channel-number="4",Apple Bip Bop - Ses ve Görüntü Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-05" tvg-name="Apple fMP4 - Çoklu Format Testi" group-title="Technical Tests" tvg-chno="5" channel-number="5",Apple fMP4 - Çoklu Format Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-06" tvg-name="Big Buck Bunny - Blender Foundation (2008)" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg",Big Buck Bunny - Blender Foundation (2008)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-07" tvg-name="Sintel - Blender Foundation (2010)" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/500px-Sintel_poster.jpg",Sintel - Blender Foundation (2010)
+https://cdn.theoplayer.com/video/sintel/nosubs.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-08" tvg-name="Tears of Steel - Blender Foundation (2012)" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Tos-poster.png/500px-Tos-poster.png",Tears of Steel - Blender Foundation (2012)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-09" tvg-name="Elephants Dream - Blender Foundation (2006)" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Elephants_Dream_-_Final_Poster_Source.png/500px-Elephants_Dream_-_Final_Poster_Source.png",Elephants Dream - Blender Foundation (2006)
+https://cdn.theoplayer.com/video/elephants-dream/playlist.m3u8
+#EXTINF:-1 tvg-id="kanka-demo-v3-10" tvg-name="Glass Half - Blender Foundation" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Glass_Half_-_screenshot-intro_scene.png/500px-Glass_Half_-_screenshot-intro_scene.png",Glass Half - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Glass_Half_-_3D_animation_with_OpenGL_cartoon_rendering.webm/Glass_Half_-_3D_animation_with_OpenGL_cartoon_rendering.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-11" tvg-name="Spring - Blender Foundation" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Spring2019PillarPosterBlender.jpg/500px-Spring2019PillarPosterBlender.jpg",Spring - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Spring_-_Blender_Open_Movie.webm/Spring_-_Blender_Open_Movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-12" tvg-name="Cosmos Laundromat - Blender Foundation" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/CosmosLaundromatPoster.jpg/500px-CosmosLaundromatPoster.jpg",Cosmos Laundromat - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-13" tvg-name="Charge - Blender Studio (2022)" group-title="Movies" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm/1280px-Charge_-_Blender_Open_Movie-full_movie.webm.jpg",Charge - Blender Studio (2022)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm/Charge_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-14" tvg-name="Coffee Run - Blender Studio (2020)" group-title="Movies" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/1280px-Coffee_Run_-_Blender_Open_Movie-full_movie.webm.jpg",Coffee Run - Blender Studio (2020)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm/Coffee_Run_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-15" tvg-name="WING IT! - Blender Studio (2023)" group-title="Movies" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm/1280px-WING_IT%21_-_Blender_Open_Movie-full_movie.webm.jpg",WING IT! - Blender Studio (2023)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/3/38/WING_IT!_-_Blender_Open_Movie-full_movie.webm/WING_IT!_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-16" tvg-name="The Daily Dweebs - Blender Studio (2017)" group-title="Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/The_Daily_Dweebs-movie_poster.png/500px-The_Daily_Dweebs-movie_poster.png",The Daily Dweebs - Blender Studio (2017)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm/The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-17" tvg-name="HERO - Blender Studio (2018)" group-title="Movies" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/HERO_-_Blender_Open_Movie-full_movie.webm/1280px-HERO_-_Blender_Open_Movie-full_movie.webm.jpg",HERO - Blender Studio (2018)
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/HERO_-_Blender_Open_Movie-full_movie.webm/HERO_-_Blender_Open_Movie-full_movie.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-18" tvg-name="Dünya - Gece ve Gündüz - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005570/Earth_wAtmos_spin_02-01000-preview.jpg",Dünya - Gece ve Gündüz - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005570/Earth_wAtmos_spin_02_1080p60.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-19" tvg-name="Ay - 2026 Evreleri - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005049/phase_waxing_crescent-2028_print.jpg",Ay - 2026 Evreleri - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005588/phases_2026_plain_s_720p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-20" tvg-name="Güneş Sistemi - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005674/solar_system-Still004_preview.jpg",Güneş Sistemi - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005674/solar_system_EIC_3840x1080.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-21" tvg-name="Mars - Viking Görüntüleri - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000700/a000775/a000775-00010_print.png",Mars - Viking Görüntüleri - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000700/a000775/a000775.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-22" tvg-name="Jüpiter - Yörünge - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004500/a004567/jupiter_opposition_4k_60fps1000_print.jpg",Jüpiter - Yörünge - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004500/a004567/jupiter_opposition_1080p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-23" tvg-name="Lucy - Asteroit Görevi - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004719/Lucy_full_01-3375_print.jpg",Lucy - Asteroit Görevi - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004719/Lucy_oblique_to_top_wPlanets_04_1080p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-24" tvg-name="Io - Jüpiter’in Uydusu - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030706/io_in_motion_grid_1280x720_print.jpg",Io - Jüpiter’in Uydusu - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030706/io_in_motion_grid_1280x720.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-25" tvg-name="Mars - Tharsis Dağları - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000600/a000661/a000661-00010_print.png",Mars - Tharsis Dağları - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a000600/a000661/a000661.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-26" tvg-name="Ay Tutulması - 2025 - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005604/umbracam_utc_preview.jpg",Ay Tutulması - 2025 - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005471/umbracam_utc_202503_720p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-27" tvg-name="Ay Tutulması - Ay’dan Görünüm - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004300/a004341/eclipse-0540_print.jpg",Ay Tutulması - Ay’dan Görünüm - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004300/a004341/from_moon_720p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-28" tvg-name="Neptün - Manyetik Alan - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004100/a004145/Neptune_NeptuneSouthSummer_Dayside-slate_BaseRig-HD1080i-1500_print.jpg",Neptün - Manyetik Alan - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004100/a004145/Neptune_NeptuneSouthSummer_Dayside-HD1080i_p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-29" tvg-name="Merkür - Güneş Geçişi - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004400/a004463/AIA304MercuryComposite-01500_print.jpg",Merkür - Güneş Geçişi - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004400/a004463/AIA304MercuryComposite_2048p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-30" tvg-name="Güneş - X Sınıfı Patlama - NASA SVS" group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005000/20220503_AR12994X11_AIA131_PSF_stamped-000428_print.jpg",Güneş - X Sınıfı Patlama - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005000/20220503_AR12994X11_AIA131_PSF_stamped_1024p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-31" tvg-name="Caminandes S01E01 - Llama Drama" group-title="Series | Caminandes" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/1280px-Caminandes-_Llama_Drama_-_Short_Movie.ogv.jpg" type="series" season="1" episode="1",Caminandes S01E01 - Llama Drama
+https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d0/Caminandes-_Llama_Drama_-_Short_Movie.ogv/Caminandes-_Llama_Drama_-_Short_Movie.ogv.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-32" tvg-name="Caminandes S01E02 - Gran Dillama" group-title="Series | Caminandes" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm/1280px-Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm.jpg" type="series" season="1" episode="2",Caminandes S01E02 - Gran Dillama
+https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm/Caminandes%2C_Gran_Dillama_-_Blender_Foundation.webm.480p.vp9.webm
+#EXTINF:-1 tvg-id="kanka-demo-v3-33" tvg-name="Caminandes S01E03 - Llamigos" group-title="Series | Caminandes" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/1280px-Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.jpg" type="series" season="1" episode="3",Caminandes S01E03 - Llamigos
+https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm.480p.vp9.webm
