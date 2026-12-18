@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 group-title="Live Tests",KANKA Demo - Canlı HLS TS
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+#EXTINF:-1 group-title="Live Tests",KANKA Demo - Canlı HLS fMP4
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8?hls_fmp4
+#EXTINF:-1 group-title="Technical Tests",Apple Bip Bop - Ses ve Görüntü Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 group-title="Technical Tests",Apple fMP4 - Çoklu Format Testi
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 group-title="Live Tests",Canlı HLS - Test Kartı
+https://vs-dash-ww-rd-live.akamaized.net/pl/testcard2020/avc-mobile.m3u8
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/bf1f3fb5-b119-4f9f-9930-8e20e892b898.jpg",Big Buck Bunny - Blender Foundation
+https://video.blender.org/object-storage/web_videos/bf1f3fb5-b119-4f9f-9930-8e20e892b898-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40.jpg",Sintel - Blender Foundation
+https://video.blender.org/object-storage/web_videos/0eb052d0-fd51-43e6-aa33-ecdbf77a5d40-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/8533ea43-4271-4a57-9694-e9d0b35e1aa1.jpg",Tears of Steel - Blender Foundation
+https://video.blender.org/object-storage/web_videos/8533ea43-4271-4a57-9694-e9d0b35e1aa1-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5.jpg",Elephants Dream - Blender Foundation
+https://video.blender.org/object-storage/web_videos/cccc3e60-0291-4ecc-aa56-39b2e2c7d0d5-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/3d95fb3d-c866-42c8-9db1-fe82f48ccb95.jpg",Spring - Blender Foundation
+https://video.blender.org/object-storage/web_videos/3d95fb3d-c866-42c8-9db1-fe82f48ccb95-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/0dd54e62-2ae7-4db9-8144-4da805fbe4ba.jpg",Charge - Blender Foundation
+https://video.blender.org/object-storage/web_videos/70528f27-fd51-479f-8146-abb5a7a81fff-720.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1.jpg",Coffee Run - Blender Foundation
+https://video.blender.org/object-storage/web_videos/ff8fe61b-026f-4f07-b66b-2a790d6f6ab1-480.mp4
+#EXTINF:-1 group-title="Movies" tvg-logo="https://video.blender.org/lazy-static/thumbnails/f507dfdc-e73e-45a4-9778-d758cbe1ce96.jpg",Cosmos Laundromat - Blender Foundation
+https://video.blender.org/object-storage/web_videos/f507dfdc-e73e-45a4-9778-d758cbe1ce96-480.mp4
+#EXTINF:-1 group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005570/Earth_wAtmos_spin_02-01000-preview.jpg",Dünya - Gece ve Gündüz - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005570/Earth_wAtmos_spin_02_1080p60.mp4
+#EXTINF:-1 group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005049/phase_waxing_crescent-2028_print.jpg",Ay - 2026 Evreleri - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005588/phases_2026_plain_s_720p30.mp4
+#EXTINF:-1 group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004500/a004567/jupiter_opposition_4k_60fps1000_print.jpg",Jüpiter - Yörünge - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004500/a004567/jupiter_opposition_1080p30.mp4
+#EXTINF:-1 group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030706/io_in_motion_grid_1280x720_print.jpg",Io - Jüpiter’in Uydusu - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030700/a030706/io_in_motion_grid_1280x720.mp4
+#EXTINF:-1 group-title="Documentary Samples" tvg-logo="https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005604/umbracam_utc_preview.jpg",Ay Tutulması - 2025 - NASA SVS
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005471/umbracam_utc_202503_720p30.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-32" tvg-name="Caminandes S01E02 - Gran Dillama" group-title="Series | Caminandes" tvg-logo="https://video.blender.org/lazy-static/thumbnails/fb70d459-48d2-4db5-adba-813c84f9200a.jpg" type="series" season="1" episode="2",Caminandes S01E02 - Gran Dillama
+https://video.blender.org/object-storage/web_videos/fb70d459-48d2-4db5-adba-813c84f9200a-480.mp4
+#EXTINF:-1 tvg-id="kanka-demo-v3-33" tvg-name="Caminandes S01E03 - Llamigos" group-title="Series | Caminandes" tvg-logo="https://video.blender.org/lazy-static/thumbnails/23f3ef79-15dc-44c5-aa45-cf92e78a4509.jpg" type="series" season="1" episode="3",Caminandes S01E03 - Llamigos
+https://video.blender.org/object-storage/web_videos/23f3ef79-15dc-44c5-aa45-cf92e78a4509-480.mp4
