@@ -1,0 +1,27 @@
+# KANKA SOFTWARE — Demo QA V2
+18 Aralık 2026. Ücretsiz oynatıcı kalite testi için örnek akış referansları. Bu liste bir TV aboneliği veya ücretli kanal paketi değildir. Film ve belgesel girdileri canlı yayın değil, isteğe bağlı örnek videolardır. İlk 8 HLS kaynağında manifest/medya segmenti kontrol edilmiş, 13 yeni video için HTTP 206 ve video MIME türü doğrulanmıştır. Gerçek cihazda oynatma henüz test edilmemiştir. 
+Canlı HLS: Unified Streaming (https://docs.unified-streaming.com/best-practice/dai.html)
+Apple HLS geliştirici örnekleri (https://developer.apple.com/streaming/examples/)
+Big Buck Bunny © Blender Foundation CC BY 3.0 (https://peach.blender.org/about/)
+Sintel © Blender Foundation CC BY 3.0 (https://durian.blender.org/sharing/)
+Tears of Steel © Blender Foundation CC BY 3.0 (https://mango.blender.org/about/)
+Elephants Dream © Blender Foundation / Netherlands Media Art Institute CC BY 2.5 (https://orange.blender.org/press/)
+HLS film örnekleri: https://github.com/THEOplayer/samples-android-sdk/blob/master/common/src/main/java/com/theoplayer/sample/common/SourceManager.kt , https://github.com/video-dev/hls.js/blob/master/demo/basic-usage.html , https://docs.unified-streaming.com/documentation/vod/player-urls.html
+Wikimedia film örnekleri: orijinal filmler Blender Foundation'a aittir, her kaynak sayfasındaki CC BY koşulları, atıflar ve film jenerikleri korunmalıdır. Bilim görselleri NASA Scientific Visualization Studio'dandır. NASA SVS içerik kullanım koşulları: https://science.nasa.gov/svs/svs-faq/ ; NASA işaretiyle ilişki/sponsorluk iddia edilmez. 
+Demo CDN'leri yalnızca geliştirici testi amacıyla referanslanmıştır; yoğun ve ticari yeniden dağıtım için koşullar ayrıca teyit edilmelidir.
+
+- Caminandes 2 - Gran Dillama - Blender Foundation: https://commons.wikimedia.org/wiki/File:Caminandes,_Gran_Dillama_-_Blender_Foundation.webm
+- Caminandes 3 - Llamigos - Blender Foundation: https://commons.wikimedia.org/wiki/File:Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm
+- Glass Half - Blender Foundation: https://commons.wikimedia.org/wiki/File:Glass_Half_-_3D_animation_with_OpenGL_cartoon_rendering.webm
+- Spring - Blender Foundation: https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm
+- Cosmos Laundromat - Blender Foundation: https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm
+- Dünya - Gece ve Gündüz - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Ay - 2026 Evreleri - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Güneş Sistemi - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Mars - Viking Görüntüleri - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Jüpiter - Yörünge - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Lucy - Asteroit Görevi - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Io - Jüpiter’in Uydusu - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+- Mars - Tharsis Dağları - NASA SVS: https://science.nasa.gov/svs/svs-faq/
+
+İzinleri doğrulanmayan 15 ulusal TV kanalını eklemedik.
